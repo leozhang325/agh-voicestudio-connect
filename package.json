@@ -1,0 +1,77 @@
+{
+  "name": "@leozhang325/voicestudio-connect",
+  "version": "1.0.0",
+  "description": "Connect the VoiceStudio desktop app to Agnes Harness through its built-in MCP server, exposing speech synthesis, voice cloning, voice design and audio transcription as MCP tools.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "mcp.json",
+    "SETUP.md",
+    "package.json",
+    "README.md",
+    "README.zh-CN.md"
+  ],
+  "keywords": [
+    "agnes",
+    "agnes-plugin",
+    "mcp",
+    "model-context-protocol",
+    "voicestudio",
+    "omnivoice",
+    "tts",
+    "text-to-speech",
+    "speech-synthesis",
+    "voice-cloning",
+    "voice-design",
+    "transcription",
+    "stt"
+  ],
+  "agnes": {
+    "plugins": [
+      {
+        "export": "default",
+        "apiRange": "^5.0.0",
+        "inject": [],
+        "metadata": {
+          "displayName": "Voicestudio Connect",
+          "summary": "Voicestudio Connect for the AGH Harness workbench.",
+          "description": "Install with agh package add agh-voicestudio-connect.",
+          "locales": {
+            "zh-CN": {
+              "displayName": "Voicestudio Connect 插件",
+              "summary": "Voicestudio Connect 插件，用于 AGH Harness 工作台。",
+              "description": "使用 agh package add agh-voicestudio-connect 安装。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "tool"
+    ],
+    "metadata": {
+      "displayName": "Voicestudio Connect",
+      "summary": "Voicestudio Connect for the AGH Harness workbench.",
+      "description": "Install with agh package add agh-voicestudio-connect.",
+      "locales": {
+        "zh-CN": {
+          "displayName": "Voicestudio Connect 插件",
+          "summary": "Voicestudio Connect 插件，用于 AGH Harness 工作台。",
+          "description": "使用 agh package add agh-voicestudio-connect 安装。"
+        }
+      }
+    }
+  },
+  "engines": {
+    "node": ">=20",
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "author": "agh-voicestudio-connect contributors",
+  "license": "MIT",
+  "agnesDocs": {
+    "en": "README.md",
+    "zh-CN": "README.zh-CN.md"
+  }
+}
